@@ -8,4 +8,4 @@ An entry for the [Works on My Machine bounty on make.fun](https://make.fun/bount
 
 ## The entry
 
-It works on my machine because I never pulled commit 4f2a91c, titled 'fix'; everyone else did, and installed the bug.
+My README says 'works on my machine' because mine never pulled commit 4f2a91c, 'fix'; everyone else did, and installed the bug.

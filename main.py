@@ -5,8 +5,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "It works on my machine because I never pulled commit 4f2a91c, "
-    "titled 'fix'; everyone else did, and installed the bug."
+    "My README says 'works on my machine' because mine never pulled "
+    "commit 4f2a91c, 'fix'; everyone else did, and installed the bug."
 )
 
 
